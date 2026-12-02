@@ -1,22 +1,22 @@
 {
   "username": "mhlohh",
-  "generated_at": "2026-11-30T19:22:08Z",
+  "generated_at": "2026-12-02T02:45:29Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 741,
-  "active_days": 203,
-  "avg_per_active_day": 3.7,
+  "total_contributions": 742,
+  "active_days": 204,
+  "avg_per_active_day": 3.6,
   "current_streak": {
-    "length": 130,
-    "start": "2026-07-23",
-    "end": "2026-11-29"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
-    "length": 130,
+    "length": 131,
     "start": "2026-07-23",
-    "end": "2026-11-29"
+    "end": "2026-11-30"
   },
   "best_day": {
     "date": "2026-09-18",
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 33
+      "total": 34
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1539,6 +1543,14 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0
     }
   ]
